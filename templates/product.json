@@ -371,7 +371,7 @@
                     "christmas_text": {
                       "type": "text",
                       "settings": {
-                        "text": "<p>Order by Dec 3 for Christmas delivery</p>",
+                        "text": "<p>Order by Dec 13 for Christmas delivery</p>",
                         "width": "100%",
                         "max_width": "normal",
                         "alignment": "center",

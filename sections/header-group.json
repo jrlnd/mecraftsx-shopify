@@ -11,6 +11,54 @@
   "type": "header",
   "name": "t:names.header",
   "sections": {
+    "header_announcements": {
+      "type": "header-announcements",
+      "blocks": {
+        "announcement_shipping": {
+          "type": "_announcement",
+          "settings": {
+            "text": "EARLY HOLIDAY SALE - BUY 1 SHIRT, GET 1 ONESIE FOR $5",
+            "link": "",
+            "font": "var(--font-subheading--family)",
+            "font_size": "0.75rem",
+            "weight": "600",
+            "letter_spacing": "loose",
+            "case": "uppercase",
+            "text_color": "#f7f2ec",
+            "background_color": ""
+          },
+          "blocks": {}
+        },
+        "announcement_christmas": {
+          "type": "_announcement",
+          "settings": {
+            "text": "Shopping for Christmas? Order by Dec 13 for delivery before Christmas.",
+            "link": "",
+            "font": "var(--font-subheading--family)",
+            "font_size": "0.75rem",
+            "weight": "600",
+            "letter_spacing": "loose",
+            "case": "uppercase",
+            "text_color": "#f7f2ec",
+            "background_color": "#8b2e2a"
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "announcement_shipping",
+        "announcement_christmas"
+      ],
+      "settings": {
+        "speed": 5,
+        "section_width": "full-width",
+        "background_color": "#5a3a24",
+        "divider_width": 0,
+        "divider_color": "",
+        "padding-block-start": 10,
+        "padding-block-end": 10
+      }
+    },
     "header_section": {
       "type": "header",
       "blocks": {
@@ -29,6 +77,8 @@
           "static": true,
           "settings": {
             "menu": "header-v2-menu",
+            "background_color": "{{ settings.color_palette.background }}",
+            "text_color": "",
             "type_font_primary_size": "0.75rem",
             "menu_font_style": "inverse",
             "type_font_primary_link": "subheading",
@@ -38,6 +88,8 @@
             "featured_collections_aspect_ratio": "16 / 9",
             "image_border_radius": 10,
             "navigation_bar": false,
+            "background_color_navigation_bar": "{{ settings.color_palette.background }}",
+            "text_color_navigation_bar": "",
             "drawer_accordion": false,
             "drawer_accordion_expand_first": false,
             "drawer_dividers": false
@@ -49,6 +101,7 @@
         "logo_position": "center",
         "menu_position": "left",
         "menu_row": "top",
+        "customer_account_menu": "customer-account-main-menu",
         "show_search": true,
         "search_position": "right",
         "search_row": "top",
@@ -64,58 +117,31 @@
         "enable_sticky_header": "always",
         "divider_width": 0,
         "divider_size": "page-width",
+        "divider_color": "",
         "border_width": 1,
-        "background_color_top": "#FDFAF6",
-        "text_color_transparent_home": "#FDFAF6",
+        "bottom_border_color": "#e2d6c6",
+        "border_only_when_sticky": true,
+        "actions_display_style": "icon",
+        "actions_font_size": "0.875rem",
+        "actions_font": "body",
+        "actions_text_case": "none",
+        "background_color_top": "#fdfaf6",
+        "text_color_top": "#5a3a24",
+        "background_color_bottom": "",
+        "text_color_bottom": "",
+        "bubble_style": "default",
+        "bubble_background_color": "",
+        "bubble_text_color": "",
         "enable_transparent_header_home": true,
-        "transparent_header_gradient": true,
+        "home_inverse_logo": false,
+        "text_color_transparent_home": "#fdfaf6",
         "enable_transparent_header_product": false,
+        "product_inverse_logo": false,
+        "text_color_transparent_product": "",
         "enable_transparent_header_collection": false,
-        "text_color_top": "#5A3A24",
-        "bottom_border_color": "#E2D6C6",
-        "border_only_when_sticky": true
-      }
-    },
-    "header_announcements": {
-      "type": "header-announcements",
-      "blocks": {
-        "announcement_shipping": {
-          "type": "_announcement",
-          "settings": {
-            "text": "Black Friday Sale - 25% off",
-            "font": "var(--font-subheading--family)",
-            "font_size": "0.75rem",
-            "weight": "600",
-            "letter_spacing": "loose",
-            "case": "uppercase",
-            "text_color": "#F7F2EC"
-          }
-        },
-        "announcement_christmas": {
-          "type": "_announcement",
-          "settings": {
-            "text": "Shopping for Christmas? Order by Dec 3 for delivery before Christmas.",
-            "font": "var(--font-subheading--family)",
-            "font_size": "0.75rem",
-            "weight": "600",
-            "letter_spacing": "loose",
-            "case": "uppercase",
-            "text_color": "#F7F2EC",
-            "background_color": "#8b2e2a"
-          }
-        }
-      },
-      "block_order": [
-        "announcement_shipping",
-        "announcement_christmas"
-      ],
-      "settings": {
-        "speed": 5,
-        "section_width": "full-width",
-        "background_color": "#5A3A24",
-        "divider_width": 0,
-        "padding-block-start": 10,
-        "padding-block-end": 10
+        "collection_inverse_logo": false,
+        "text_color_transparent_collection": "",
+        "transparent_header_gradient": true
       }
     }
   },
