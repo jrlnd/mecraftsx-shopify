@@ -129,34 +129,10 @@
         "disabled": false,
         "settings": {}
       },
-      "7322671195855991875": {
-        "type": "shopify://apps/discount-mix/blocks/discount-view/791c666a-e939-4fd3-bdd3-b122066bb588",
+      "8023178096671368477": {
+        "type": "shopify://apps/smart-discounts/blocks/embed/019d1c1c-2c4b-704e-be88-ea7fd20c9afb",
         "disabled": false,
-        "settings": {
-          "discounted-price-background-color": "#000000",
-          "card-discounted-price-font-size": 16,
-          "product-discounted-price-font-size": 18,
-          "home-badge": true,
-          "collection-badge": true,
-          "product-badge": true,
-          "round-price-to-whole-number": false,
-          "trailing-zero": false,
-          "sale-badge-text": "",
-          "sale-badge-background-color": "#000000",
-          "sale-badge-text-color": "#ffffff",
-          "sale-badge-font-size": 12,
-          "sale-badge-border-radius": 12,
-          "timeout": 500,
-          "show-tier-table": false,
-          "tier-quantity-header-text": "",
-          "tier-discount-header-text": "",
-          "tier-table-background-color": "transparent",
-          "tier-table-text-color": "#000000",
-          "tier-table-border-color": "#cccccc",
-          "tier-table-border-width": 1,
-          "tier-table-border-radius": 5,
-          "tier-table-font-size": 14
-        }
+        "settings": {}
       }
     },
     "color_palette": {
