@@ -285,6 +285,14 @@
                 "bundle_id": ""
               }
             },
+            "smart_discounts_smart_widget_D3TGmV": {
+              "type": "shopify://apps/smart-discounts/blocks/smart-widget/019d1c1c-2c4b-704e-be88-ea7fd20c9afb",
+              "settings": {}
+            },
+            "smart_discounts_widget_q7hJ4U": {
+              "type": "shopify://apps/smart-discounts/blocks/widget/019d1c1c-2c4b-704e-be88-ea7fd20c9afb",
+              "settings": {}
+            },
             "product_assurances": {
               "type": "group",
               "settings": {
@@ -550,6 +558,8 @@
             "size_guide",
             "buy_buttons_eYQEYi",
             "smart_discounts_smart_bundle_builder_RDWMER",
+            "smart_discounts_smart_widget_D3TGmV",
+            "smart_discounts_widget_q7hJ4U",
             "product_assurances",
             "accordion_NKWPiW",
             "disclosures_hFEnPD"
