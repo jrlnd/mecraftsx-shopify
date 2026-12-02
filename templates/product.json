@@ -279,6 +279,12 @@
               },
               "block_order": []
             },
+            "smart_discounts_smart_bundle_builder_RDWMER": {
+              "type": "shopify://apps/smart-discounts/blocks/smart-bundle-builder/019d1c1c-2c4b-704e-be88-ea7fd20c9afb",
+              "settings": {
+                "bundle_id": ""
+              }
+            },
             "product_assurances": {
               "type": "group",
               "settings": {
@@ -543,6 +549,7 @@
             "variant_picker_R3rGDr",
             "size_guide",
             "buy_buttons_eYQEYi",
+            "smart_discounts_smart_bundle_builder_RDWMER",
             "product_assurances",
             "accordion_NKWPiW",
             "disclosures_hFEnPD"
