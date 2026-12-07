@@ -17,7 +17,7 @@
         "announcement_shipping": {
           "type": "_announcement",
           "settings": {
-            "text": "EARLY HOLIDAY SALE - BUY 1 SHIRT + 1 SWEATSHIRT, GET 1 TOTE FOR $5",
+            "text": "EARLY HOLIDAY SALE - BUY 3 SHIRTS, GET THE 4TH ONE FREE",
             "link": "",
             "font": "var(--font-subheading--family)",
             "font_size": "0.75rem",
