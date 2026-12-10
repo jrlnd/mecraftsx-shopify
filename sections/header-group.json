@@ -17,7 +17,7 @@
         "announcement_shipping": {
           "type": "_announcement",
           "settings": {
-            "text": "EARLY HOLIDAY SALE - BUY SHIRT + SWEATER + TOTE, GET 25% OFF",
+            "text": "EARLY HOLIDAY SALE - BUY 2 SHIRTS, GET FREE SHIPPING",
             "link": "",
             "font": "var(--font-subheading--family)",
             "font_size": "0.75rem",
